@@ -1,4 +1,4 @@
-# EdTech-Industry---Classification-and-Hypothesis-Testing
+# EdTech-Industry
 ## Context
 The EdTech industry has been surging in the past decade immensely, and according to a forecast, 
 the Online Education market, would be worth $286.62bn by 2023, with a compound annual growth 
